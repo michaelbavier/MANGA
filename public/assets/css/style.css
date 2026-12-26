@@ -1,261 +1,228 @@
-*{
-  padding: 0px;
-  margin: 0px;
+* {
+  padding: 0;
+  margin: 0;
   text-decoration: none;
+  box-sizing: border-box;
 }
 
-body{
-  background-image: url(../../assets/images/logo/metallic-wallpaper4.jpg);
+body {
+  background-image: url(../images/logo/metallic-wallpaper4.jpg);
   background-size: cover;
   background-repeat: no-repeat;
+  min-height: 100vh;
 }
 
-
-/*............................................................................
-                                  MAIN-CONTAINER
-.............................................................................*/
-.main-container{
+/* Main container */
+.main-container {
   height: auto;
   width: 100%;
 }
 
-
-/*--------------------------------------------------------------------------------
-                                          Nav Bar
-----------------------------------------------------------------------------------*/
-header{
-height: 50px;
-width: 100%;
-display:flex;
-color: white;
-align-items: center;
-color: white;
-font-family: 'Joti One', cursive;
-background-color: #2C2E3D;
-opacity: 0.7;
-
+/* Nav Bar */
+header {
+  min-height: 50px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 12px;
+  color: white;
+  font-family: 'Joti One', cursive;
+  background-color: rgba(44, 46, 61, 0.7);
 }
 
-header h1{
+header h1 {
   width: 300px;
   text-align: center;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto;
 }
 
-header a{
-  width: 35%;
-  margin-left: 10px;
+header a {
+  color: white;
+  white-space: nowrap;
 }
 
-header p{
+header p {
   width: 50px;
-  align-items: center;
   text-decoration: none;
   color: white;
 }
 
-.connexion{
+.connexion {
   margin-right: 10px;
-  width: 35%;
-  text-align: center;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-around;
   align-items: center;
+  gap: 8px;
   text-shadow: 2px 2px 2px black;
   color: white;
 }
 
-.login{
-width: 150px;
+.login {
+  width: 150px;
 }
 
-.envois{
+.envois {
   margin-top: -10px;
   height: 25px;
   width: 80px;
   font-size: large;
 }
 
-.button{
+.button {
   width: 70px;
   height: 30px;
   background-color: #12171A;
-  border: #154360;
+  border: 1px solid #154360;
   color: white;
   font-family: 'Joti One', cursive;
-
+  cursor: pointer;
 }
 
-/*--------------------------------------------------------------------------------
-                                              Diaporama
----------------------------------------------------------------------------------*/
-
-.diaporama{
+/* Diaporama */
+.diaporama {
   height: 394px;
   width: 100%;
-  margin: 0 auto;
-  background-image: url(../../assets/images/imgC/demon.png);
+  margin: 0 auto 30px;
+  background-image: url(../images/imgC/demon.png);
   background-repeat: no-repeat;
   background-size: cover;
-  background-position-y: -150px;
-  margin-bottom: 30px;
-
-  animation-name: diaporama;
-  animation-duration: 15s;
-  animation-timing-function:linear;
-  animation-iteration-count:infinite;
-  animation-direction: normal;
+  background-position: center -150px;
+  animation: diaporama 15s linear infinite;
 }
 
-@-webkit-keyframes diaporama{
-  0%, 5% {background-image: url(../../assets/images/imgC/demon.png);}
-  25%, 30% {background-image: url(../../assets/images/imgC/death.jpg);}
-  50%, 55% {background-image: url(../../assets/images/imgC/imgCentral.jpg);}
-  75%, 80% {background-image: url(../../assets/images/imgC/myhero.jpg);}
-
+@keyframes diaporama {
+  0%, 5% { background-image: url(../images/imgC/demon.png); }
+  25%, 30% { background-image: url(../images/imgC/death.jpg); }
+  50%, 55% { background-image: url(../images/imgC/imgCentral.jpg); }
+  75%, 80% { background-image: url(../images/imgC/myhero.jpg); }
+  95%, 100% { background-image: url(../images/imgC/demon.png); }
 }
 
-@-moz-keyframes diaporama{
-  0%, 5% {background-image: url(../../assets/images/imgC/demon.png);}
-  25%, 30% {background-image: url(../../assets/images/imgC/death.jpg);}
-  50%, 55% {background-image: url(../../assets/images/imgC/imgCentral.jpg);}
-  75%, 80% {background-image: url(../../assets/images/imgC/myhero.jpg);}
-}
-
-@keyframes diaporama{
-  0%, 5% {background-image: url(../../assets/images/imgC/demon.png);}
-  25%, 30% {background-image: url(../../assets/images/imgC/death.jpg);}
-  50%, 55% {background-image: url(../../assets/images/imgC/imgCentral.jpg);}
-  75%, 80% {background-image: url(../../assets/images/imgC/myhero.jpg);}
-}
-
-/*------------------------------------------------------------------------------
-                                      DESCRIPTIF
-------------------------------------------------------------------------------*/
-
-.descriptif{
-  height: 40px;
+/* Descriptif */
+.descriptif {
+  min-height: 40px;
   width: 100%;
   text-align: center;
   color: white;
   font-size: x-large;
   font-family: 'Joti One', cursive;
-  background-color: #2C2E3D;
-  opacity: 0.7
+  background-color: rgba(44, 46, 61, 0.7);
 }
 
-
-
-/*-----------------------------------------------------------------------------------
-Block Principal
------------------------------------------------------------------------------------------*/
-
-.block_principal{
-  height: 514px;
+/* Block Principal */
+.block_principal {
+  min-height: 514px;
   width: 100%;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-around;
+  gap: 16px;
+  padding: 0 12px 24px;
 }
 
-.block_contenu{
-  width: 350px;
-  height: 477px;
+.block_contenu {
+  width: 320px;
+  min-height: 477px;
   text-align: center;
   color: black;
-  margin: 0px;
+  margin: 0;
   border-radius: 15%;
-  border: 1px #2C2E3D solid;
+  border: 1px solid #2C2E3D;
   text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px 0;
 }
 
-.block{
+.block {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 210px;
+  height: 205px;
   width: auto;
-  transition: all .5s ease-in-out;
-  margin: 20px;
+  transition: all 0.5s ease-in-out;
+  margin: 10px 20px;
   background-color: black;
   border-radius: 15%;
   cursor: pointer;
+  overflow: hidden;
+}
+
+.block a {
+  color: white;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 2px 2px 4px black;
 }
 
 .block:hover {
-  background-color: rgba(123, 123, 200, 0.1)!important;
-  font-size: 20px;
-  color: white;
+  filter: brightness(1.15);
+  transform: scale(1.02);
 }
 
-
-
-
-.action{
-  background-image: url(../../assets/images/globe/test.jpg);
+.action {
+  background-image: url(../images/globe/test.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-
-.romance{
-  background-image: url(../../assets/images/globe/romance.jpg);
+.romance {
+  background-image: url(../images/globe/romance.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-.aventure{
-  background-image: url(../../assets/images/globe/aventure.jpg);
+.aventure {
+  background-image: url(../images/globe/aventure.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-.policier{
-  background-image: url(../../assets/images/globe/policier.jpg);
+.policier {
+  background-image: url(../images/globe/policier.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-.science-fiction{
-  background-image: url(../../assets/images/globe/science.jpg);
+.science-fiction {
+  background-image: url(../images/globe/science.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-.fantastique{
-  background-image: url(../../assets/images/globe/fantastique.jpg);
+.fantastique {
+  background-image: url(../images/globe/fantastique.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-.manga_celebre{
-  background-image: url(../../assets/images/globe/celebre.jpg);
+.manga_celebre {
+  background-image: url(../images/globe/celebre.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-.sport{
-  background-image: url(../../assets/images/globe/21.jpg);
+.sport {
+  background-image: url(../images/globe/21.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-/*----------------------------------------------------------------------------
-Footer
-------------------------------------------------------------------------------*/
-
-footer{
+/* Footer */
+footer {
   height: 30px;
-  background-color: #2C2E3D;
-  opacity: 0.7;
+  background-color: rgba(44, 46, 61, 0.7);
 }
 
-
-/*------------------------------------------------------------------------------
-page action
--------------------------------------------------------------------------------*/
-
-.main_full{
+/* Page action */
+.main_full {
   height: auto;
   width: 100%;
   margin: 0 auto;
@@ -263,20 +230,20 @@ page action
   flex-wrap: wrap;
 }
 
-.main_action h1{
-  height: 3vw;
-  background-color:#7fb3d5;
+.main_action h1 {
+  min-height: 3vw;
+  background-color: #7fb3d5;
   text-shadow: 2px 2px 2px black;
   color: white;
   text-align: center;
 }
 
-.titel{
+.titel {
   margin-top: 1vw;
-  height: 2vw;
-  width: 100;
+  min-height: 2vw;
+  width: 100%;
   background-color: #12171A;
-  border:#5d6d7e;
+  border: 1px solid #5d6d7e;
   font-family: 'Joti One', cursive;
   font-size: 1vw;
   text-align: center;
@@ -285,57 +252,48 @@ page action
   margin-bottom: 1vw;
 }
 
-h4{
-width: 20vw;
-height: 20vw;
-text-align: center;
+h4 {
+  width: 20vw;
+  height: 20vw;
+  text-align: center;
 }
 
-.action_img{
-height: 16vw;
-width: 10vw;
-margin-bottom: 3vw;
-margin-left: auto;
-margin-right: auto;
-border: 1px #154360 solid;
-}
-
-.action_img img{
-  height: 17vw;
+.action_img {
+  height: 16vw;
   width: 10vw;
+  margin: 0 auto 3vw;
+  border: 1px solid #154360;
+  overflow: hidden;
 }
 
-
-.integrale{
-width: 20vw;
-height: 25vw;
-margin: 44px;
-text-align: center;
-background-color: #2C2E3D;
-opacity: 0.7;
-border-radius: 10%;
-overflow: hidden;
-border: 1px #154360 solid;
+.action_img img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
 }
 
+.integrale {
+  width: 20vw;
+  height: 25vw;
+  margin: 44px;
+  text-align: center;
+  background-color: rgba(44, 46, 61, 0.7);
+  border-radius: 10%;
+  overflow: hidden;
+  border: 1px solid #154360;
+}
 
-.scan{
+.scan {
   width: 80px;
   height: 30px;
   background-color: #12171A;
-  border: #154360;
+  border: 1px solid #154360;
   color: white;
 }
 
-/*//////////////////////////////////////////////////////////////////////
-
-                      /*TABLETTE*/
-
-/*/////////////////////////////////////////////////////////////////////*/
-
+/* Tablette */
 @media screen and (max-width: 1400px) {
   .integrale {
     width: 200px;
   }
-
 }
